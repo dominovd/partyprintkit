@@ -1,0 +1,119 @@
+{
+ "year": 2027,
+ "holidays": [
+  {
+   "date": "2027-01-01",
+   "label": "New Year's Day",
+   "weekday": "Friday",
+   "display": "January 1"
+  },
+  {
+   "date": "2027-01-18",
+   "label": "MLK Jr. Day",
+   "weekday": "Monday",
+   "display": "January 18"
+  },
+  {
+   "date": "2027-02-14",
+   "label": "Valentine's Day",
+   "weekday": "Sunday",
+   "display": "February 14"
+  },
+  {
+   "date": "2027-02-15",
+   "label": "Presidents' Day",
+   "weekday": "Monday",
+   "display": "February 15"
+  },
+  {
+   "date": "2027-03-17",
+   "label": "St. Patrick's Day",
+   "weekday": "Wednesday",
+   "display": "March 17"
+  },
+  {
+   "date": "2027-03-28",
+   "label": "Easter",
+   "weekday": "Sunday",
+   "display": "March 28"
+  },
+  {
+   "date": "2027-05-09",
+   "label": "Mother's Day",
+   "weekday": "Sunday",
+   "display": "May 9"
+  },
+  {
+   "date": "2027-05-31",
+   "label": "Memorial Day",
+   "weekday": "Monday",
+   "display": "May 31"
+  },
+  {
+   "date": "2027-06-19",
+   "label": "Juneteenth",
+   "weekday": "Saturday",
+   "display": "June 19"
+  },
+  {
+   "date": "2027-06-20",
+   "label": "Father's Day",
+   "weekday": "Sunday",
+   "display": "June 20"
+  },
+  {
+   "date": "2027-07-04",
+   "label": "Independence Day",
+   "weekday": "Sunday",
+   "display": "July 4"
+  },
+  {
+   "date": "2027-09-06",
+   "label": "Labor Day",
+   "weekday": "Monday",
+   "display": "September 6"
+  },
+  {
+   "date": "2027-10-11",
+   "label": "Columbus Day",
+   "weekday": "Monday",
+   "display": "October 11"
+  },
+  {
+   "date": "2027-10-31",
+   "label": "Halloween",
+   "weekday": "Sunday",
+   "display": "October 31"
+  },
+  {
+   "date": "2027-11-11",
+   "label": "Veterans Day",
+   "weekday": "Thursday",
+   "display": "November 11"
+  },
+  {
+   "date": "2027-11-25",
+   "label": "Thanksgiving",
+   "weekday": "Thursday",
+   "display": "November 25"
+  },
+  {
+   "date": "2027-12-24",
+   "label": "Christmas Eve",
+   "weekday": "Friday",
+   "display": "December 24"
+  },
+  {
+   "date": "2027-12-25",
+   "label": "Christmas Day",
+   "weekday": "Saturday",
+   "display": "December 25"
+  },
+  {
+   "date": "2027-12-31",
+   "label": "New Year's Eve",
+   "weekday": "Friday",
+   "display": "December 31"
+  }
+ ]
+}

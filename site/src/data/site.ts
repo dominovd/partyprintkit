@@ -21,6 +21,8 @@ export const routes = {
   banners: { href: '/banners/', label: 'Banners', built: true },
   bannerLetters: { href: '/banners/letters/', label: 'Printable banner letters', built: true },
   partyHats: { href: '/party-hats/', label: 'Party hats', built: true },
+  calendars: { href: '/calendars/', label: 'Calendars', built: false },
+  calendar2027: { href: '/calendars/2027/', label: '2027 calendar', built: true },
   toppers: { href: '/cupcake-toppers/', label: 'Cupcake toppers', built: false },
   signs: { href: '/party-signs/', label: 'Party signs', built: false },
   tags: { href: '/favor-tags/', label: 'Favor tags', built: false },
@@ -47,6 +49,6 @@ export const routes = {
 export const nav: Route[] = [routes.printables, routes.printingGuide];
 
 export const footerColumns = [
-  { title: 'Printables', links: [routes.banners, routes.bannerLetters, routes.partyHats] },
+  { title: 'Printables', links: [routes.banners, routes.bannerLetters, routes.partyHats, routes.calendar2027] },
   { title: 'PartyPrintKit', links: [routes.printingGuide, routes.about, routes.terms, routes.contact] },
 ];

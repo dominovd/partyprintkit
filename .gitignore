@@ -12,3 +12,6 @@ tmp/
 Claude outputs/
 _*.tgz
 .DS_Store
+
+# python
+__pycache__/

@@ -1,0 +1,338 @@
+---
+import Base from '../../layouts/Base.astro';
+import Shot from '../../components/Shot.astro';
+import Link from '../../components/Link.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import DownloadButton from '../../components/DownloadButton.astro';
+import TrustBar from '../../components/TrustBar.astro';
+import FaqBlock from '../../components/FaqBlock.astro';
+import { calendar2027Designs } from '../../data/kits';
+import { routes, site } from '../../data/site';
+import { pinUrl } from '../../data/pin';
+import holidayData from '../../data/generated/calendar-2027.json';
+
+const path = '/calendars/2027/';
+const designs = calendar2027Designs;
+const socialImage = designs[0].social;
+
+const pinDescription =
+  'Free printable 2027 calendar with US holidays: the whole year on one page plus twelve monthly pages. PDF for US Letter and A4, no sign-up.';
+
+const holidays = holidayData.holidays;
+
+const faq = [
+  {
+    q: 'Which holidays are marked?',
+    a: 'All federal holidays, plus the days people actually plan a celebration around: Valentine’s Day, St. Patrick’s Day, Easter, Mother’s Day, Father’s Day, Halloween, Christmas Eve and New Year’s Eve. They are circled on the year page and written into the day square on the monthly pages.',
+  },
+  {
+    q: 'Does the week start on Sunday?',
+    a: 'Yes. Every page runs Sunday to Saturday, the way US wall and desk calendars do, so the grid lines up with the one on the fridge.',
+  },
+  {
+    q: 'Can I print a single month?',
+    a: 'Yes. The monthly PDF holds one month per page, January on page 1 through December on page 12. Choose that page number in the print dialog and only that month comes out.',
+  },
+  {
+    q: 'Will it print correctly on A4?',
+    a: 'Yes. A4 has its own files, laid out for A4 rather than shrunk from Letter, so the margins and the writing squares come out the same on either paper. Print at 100% or “Actual size”.',
+  },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: '2027 Calendar Printable with Holidays',
+    url: site.origin + path,
+    primaryImageOfPage: {
+      '@type': 'ImageObject',
+      contentUrl: site.origin + socialImage,
+      width: 1000,
+      height: 1500,
+      caption: 'Printable 2027 calendar: the year on one page with US holidays circled, and a monthly page',
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: site.origin + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Printables', item: site.origin + '/printables/' },
+      { '@type': 'ListItem', position: 3, name: '2027 calendar', item: site.origin + path },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: item.a },
+    })),
+  },
+];
+---
+
+<Base
+  title="2027 Calendar Printable with Holidays: Free PDF, Year on One Page and Monthly"
+  description="Free printable 2027 calendar with US holidays. The whole year on one page plus twelve landscape monthly pages, in three designs, as print-ready PDF for US Letter and A4. No sign-up, no watermark."
+  path={path}
+  socialImage={socialImage}
+  jsonLd={jsonLd}
+>
+  <div class="wrap">
+    <Breadcrumb trail={[routes.home, routes.printables]} current="2027 calendar" />
+  </div>
+
+  <div class="design-scope">
+    {
+      designs.map((design, i) => (
+        <input
+          class="picker__radio"
+          type="radio"
+          name="calendar-design"
+          id={`design-${design.id}`}
+          checked={i === 0}
+        />
+      ))
+    }
+
+    <section class="wrap picker">
+      <div class="head">
+        <div>
+          <p class="eyebrow">Free printable calendars</p>
+          <h1 class="h1">2027 Calendar Printable with Holidays</h1>
+        </div>
+        <p class="head__lede">
+          The 2027 calendar as two printable PDFs: the whole year on one page with every holiday
+          circled, and twelve monthly pages with room to write. US Letter and A4, three designs, no
+          account.
+        </p>
+      </div>
+
+      <div class="stage">
+        <div class="stage__main">
+          {
+            designs.map((design) => (
+              <figure class="pane" data-design={design.id}>
+                <Shot id={design.sheet} loading="eager" sizes="(max-width: 1000px) 92vw, 460px" />
+              </figure>
+            ))
+          }
+        </div>
+
+        <div class="thumbs" role="group" aria-label="Choose a design">
+          {
+            designs.map((design) => (
+              <label class="thumb" for={`design-${design.id}`} data-design={design.id}>
+                <span class="thumb__img">
+                  <Shot id={design.sheet} sizes="200px" />
+                </span>
+                <span class="thumb__name">{design.name}</span>
+              </label>
+            ))
+          }
+        </div>
+
+        <p class="stage__caption">
+          One 2027 printable calendar in three designs: geometric, botanical and minimal. The year
+          page is portrait, the monthly calendar pages are landscape, and both carry the same 2027
+          calendar with holidays: federal days off plus Valentine’s Day, Easter, Halloween and the
+          rest of the year’s celebrations.
+        </p>
+      </div>
+
+      <aside class="panel">
+        <p class="panel__flag">Free instant download</p>
+        {
+          designs.map((design) => (
+            <div class="pane panel__body" data-design={design.id}>
+              <h2 class="panel__title">{design.name} 2027 Calendar</h2>
+              <p class="panel__sub">
+                Year on one page, or all twelve months one per page. Print at 100%.
+              </p>
+              <p class="panel__label">Year on one page</p>
+              <div class="panel__buttons">
+                <DownloadButton href={design.yearLetter} label="Year on one page · Letter" newTab />
+                <DownloadButton href={design.yearA4} label="Year on one page · A4" variant="ghost" newTab />
+              </div>
+              <p class="panel__label panel__label--gap">Monthly, 12 pages</p>
+              <div class="panel__buttons">
+                <DownloadButton href={design.monthsLetter} label="12 months · Letter" newTab />
+                <DownloadButton href={design.monthsA4} label="12 months · A4" variant="ghost" newTab />
+              </div>
+              <div class="panel__buttons panel__buttons--gap">
+                <DownloadButton href={design.png} label="Download PNG" variant="ghost" />
+                <a
+                  class="button button--teal"
+                  href={pinUrl({ path, media: design.social, description: pinDescription })}
+                  target="_blank"
+                  rel="noopener">Save to Pinterest</a>
+              </div>
+            </div>
+          ))
+        }
+        <p class="panel__note">No sign-up · no watermark · personal use</p>
+        <p class="panel__note panel__note--small">
+          Print from the PDF, not from this page: the PDF holds the real paper size.
+        </p>
+      </aside>
+    </section>
+  </div>
+
+  <TrustBar
+    headline="A whole year, ready for the wall."
+    items={['Download instantly', 'Print at 100%', 'Clip or punch', 'Write in the squares']}
+    icons={['↓', '⌂', '✂', '✎']}
+  />
+
+  <section class="wrap dates">
+    <div class="dates__head">
+      <p class="eyebrow">2027 calendar with holidays</p>
+      <h2 class="h2">Every date already marked.</h2>
+      <p class="lede dates__lede">
+        The US holidays and celebration days on the printable 2027 calendar, in order. The same list
+        is printed under the year page.
+      </p>
+    </div>
+    <table class="dates__table">
+      <thead>
+        <tr><th scope="col">Date</th><th scope="col">Day</th><th scope="col">Holiday</th></tr>
+      </thead>
+      <tbody>
+        {
+          holidays.map((h) => (
+            <tr>
+              <td><time datetime={h.date}>{h.display}</time></td>
+              <td>{h.weekday}</td>
+              <td>{h.label}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </section>
+
+  <section class="assembly">
+    <div class="wrap assembly__inner">
+      <div>
+        <p class="eyebrow assembly__eyebrow">Printing</p>
+        <h2 class="h2">From PDF to wall.</h2>
+        <p class="assembly__sub">
+          How to print the 2027 calendar at home so the squares stay big enough to write in.
+        </p>
+      </div>
+      <div class="assembly__cols">
+        <div>
+          <p><b>Paper.</b> Plain 90 to 120 gsm paper is enough for a monthly calendar you replace each month. For a year page that stays up all of 2027, use matte cardstock of 160 to 200 gsm.</p>
+          <p><b>Scale.</b> Choose “Actual size” or 100%. “Fit to page” shrinks the sheet and the margins, and the outer edge can disappear on printers that cannot print close to the border.</p>
+        </div>
+        <div>
+          <p><b>Orientation.</b> The year page is portrait and the monthly pages are landscape. Most printers rotate automatically; if yours does not, set landscape once before printing the twelve months.</p>
+          <p><b>Hanging.</b> Stack the twelve monthly pages and clip them at the top, or punch two holes and tie them with ribbon. Each day square is about 1.4 in wide, room for a name or a time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap kit">
+    <div class="kit__media">
+      <Shot id="kit-sheets-flatlay-vertical" sizes="(max-width: 900px) 92vw, 380px" />
+    </div>
+    <div>
+      <p class="eyebrow">When the date comes</p>
+      <h2 class="h2">Circled. Now celebrate it.</h2>
+      <p class="lede kit__lede">
+        A circled date needs a party. The decorations share the calendar’s palette, so the banner on
+        the wall matches the calendar beside it.
+      </p>
+      <div class="kit__grid">
+        <Link route={routes.birthdayBanners} class="kit__card">
+          <b>Happy birthday banner</b>
+          <span>Thirteen letter flags, print and hang</span>
+        </Link>
+        <Link route={routes.partyHats} class="kit__card">
+          <b>Party hats</b>
+          <span>Two true-size cones per sheet</span>
+        </Link>
+      </div>
+    </div>
+  </section>
+
+  <FaqBlock eyebrow="Common questions" heading="Before you print." items={faq} />
+</Base>
+
+<style>
+  .picker { display: grid; grid-template-columns: 1fr 360px; gap: 34px 30px; padding: 8px 24px 60px; align-items: start; }
+  .picker__radio { position: absolute; opacity: 0; pointer-events: none; }
+  .head { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 40px; align-items: end; margin-bottom: 6px; }
+  .head__lede { font-size: 13px; line-height: 1.55; color: var(--ink-soft); margin: 0 0 6px; }
+
+  .pane { display: none; margin: 0; }
+  .design-scope :global(#design-geometric:checked) ~ .picker [data-design='geometric'],
+  .design-scope :global(#design-botanical:checked) ~ .picker [data-design='botanical'],
+  .design-scope :global(#design-minimal:checked) ~ .picker [data-design='minimal'] { display: block; }
+
+  .stage__main { position: relative; border-radius: var(--radius); overflow: hidden; background: var(--cream-soft); border: 1px solid var(--line); aspect-ratio: 4 / 3; }
+  .stage__main .pane { height: 100%; display: grid; place-items: center; padding: 22px; }
+  .stage__main :global(img) { max-height: 100%; width: auto; display: block; border-radius: 4px; box-shadow: var(--shadow-soft); }
+
+  .thumbs { display: grid; grid-template-columns: repeat(3, minmax(0, 150px)); gap: 14px; margin-top: 14px; }
+  .thumb { display: block; cursor: pointer; border: 2px solid transparent; border-radius: 6px; padding: 3px; }
+  .thumb__img { display: block; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 4px; background: var(--cream-soft); display: grid; place-items: center; }
+  .thumb :global(img) { max-height: 100%; width: auto; display: block; }
+  .thumb__name { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--ink-soft); margin-top: 7px; }
+  .design-scope :global(#design-geometric:checked) ~ .picker .thumb[data-design='geometric'],
+  .design-scope :global(#design-botanical:checked) ~ .picker .thumb[data-design='botanical'],
+  .design-scope :global(#design-minimal:checked) ~ .picker .thumb[data-design='minimal'] { border-color: var(--coral); }
+  .design-scope :global(#design-geometric:checked) ~ .picker .thumb[data-design='geometric'] .thumb__name,
+  .design-scope :global(#design-botanical:checked) ~ .picker .thumb[data-design='botanical'] .thumb__name,
+  .design-scope :global(#design-minimal:checked) ~ .picker .thumb[data-design='minimal'] .thumb__name { color: var(--ink); }
+
+  .stage__caption { font-size: 12px; line-height: 1.55; color: var(--ink-soft); margin: 16px 0 0; max-width: 620px; }
+
+  .panel { border: 1px solid var(--line); background: var(--paper-card); border-radius: var(--radius); padding: 24px 24px 22px; box-shadow: var(--shadow-soft); }
+  .panel__flag { display: inline-block; background: #e4f1ee; color: var(--teal); border-radius: 99px; padding: 7px 12px; font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin: 0 0 16px; }
+  .panel__title { font-size: 27px; letter-spacing: -1.1px; line-height: 1.08; margin: 0 0 8px; }
+  .panel__sub { font-size: 12px; color: var(--ink-soft); margin: 0 0 18px; line-height: 1.5; }
+  .panel__label { font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--ink-soft); font-weight: 700; margin: 0 0 9px; }
+  .panel__label--gap { margin-top: 16px; }
+  .panel__buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+  .panel__buttons--gap { margin-top: 16px; }
+  .panel__buttons :global(.button) { justify-content: center; text-align: center; font-size: 12px; padding: 13px 10px; }
+  .panel__note { text-align: center; font-size: 11px; color: var(--ink-soft); margin: 14px 0 0; }
+  .panel__note--small { font-size: 10px; margin-top: 6px; }
+
+  .dates { display: grid; grid-template-columns: 34% 66%; gap: 50px; padding: 74px 24px; align-items: start; }
+  .dates__lede { margin: 16px 0 0; max-width: 340px; font-size: 15px; }
+  .dates__table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .dates__table th { text-align: left; font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--ink-soft); padding: 0 12px 10px 0; border-bottom: 1px solid var(--line); }
+  .dates__table td { padding: 9px 12px 9px 0; border-bottom: 1px solid var(--line); }
+  .dates__table td:first-child { font-weight: 700; white-space: nowrap; }
+  .dates__table td:nth-child(2) { color: var(--ink-soft); }
+
+  .assembly { background: var(--teal-deep); color: #fff; padding: 74px 0; }
+  .assembly__inner { display: grid; grid-template-columns: 34% 66%; gap: 50px; }
+  .assembly__eyebrow { color: var(--mint); }
+  .assembly__sub { font-size: 13px; line-height: 1.55; color: #cde3df; margin: 16px 0 0; max-width: 320px; }
+  .assembly__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  .assembly__cols p { font-size: 13px; line-height: 1.6; color: #d1e6e2; margin: 0 0 18px; }
+  .assembly__cols b { color: #fff; }
+
+  .kit { display: grid; grid-template-columns: 34% 66%; gap: 70px; align-items: center; padding: 80px 24px; }
+  .kit__media { border-radius: 6px; overflow: hidden; box-shadow: var(--shadow-card); }
+  .kit__media :global(img) { width: 100%; display: block; }
+  .kit__lede { margin: 0 0 24px; max-width: 520px; font-size: 16px; }
+  .kit__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 26px; }
+  .kit :global(.kit__card) { border: 1px solid var(--line); border-radius: 6px; padding: 13px 15px; background: var(--paper-card); text-decoration: none; color: inherit; display: block; }
+  .kit :global(.kit__card b) { display: block; font-size: 13px; margin-bottom: 3px; }
+  .kit :global(.kit__card span) { font-size: 11px; color: var(--ink-soft); }
+
+  @media (max-width: 1000px) {
+    .picker { grid-template-columns: 1fr; }
+    .head { grid-template-columns: 1fr; gap: 16px; align-items: start; }
+    .dates, .kit, .assembly__inner { grid-template-columns: 1fr; gap: 34px; }
+    .assembly__cols { grid-template-columns: 1fr; gap: 0; }
+  }
+</style>

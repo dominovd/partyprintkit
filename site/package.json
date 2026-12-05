@@ -8,8 +8,9 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "assets": "python3 scripts/build-product-pdfs.py && python3 scripts/build-product-previews.py && python3 scripts/build-icons.py",
-    "test": "python3 scripts/test-product-pdfs.py && python3 scripts/test-site-downloads.py"
+    "assets": "python3 engine/build.py && python3 scripts/build-product-pdfs.py && python3 scripts/build-product-previews.py && python3 scripts/build-icons.py",
+    "test": "python3 scripts/test-product-pdfs.py && python3 engine/lint_graphics.py && python3 engine/test_calendar.py && python3 scripts/test-site-downloads.py",
+    "snapshots:approve": "python3 engine/test_calendar.py --approve"
   },
   "dependencies": {
     "astro": "^7.2.10",

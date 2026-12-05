@@ -29,6 +29,7 @@ PRODUCT_EXPECTATIONS = {
     "birthday/banners": ("Download PDF", len("HAPPYBIRTHDAY")),
     # Two cones, two sheets: an R95 sector does not fit twice on one page.
     "party-hats": ("Download PDF", 2),
+    "calendars/2027": ("Year on one page", 1),
 }
 LINK = re.compile(r'href="(/downloads/[^"]+)"')
 BUTTON = re.compile(r'<a class="button[^"]*" href="(/downloads/[^"]+)"[^>]*>([^<]+)</a>')

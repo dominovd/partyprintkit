@@ -1,0 +1,53 @@
+# 2027 calendar with US holidays and celebration days.
+# Geometry lives in calendar.py; everything a product decision can change
+# lives here.
+
+id: calendar-2027
+artifact: calendar
+year: 2027
+week_start: sunday
+holidays: us-celebrations
+designs: [botanical, geometric, minimal]
+papers: [a4, letter]
+
+# Graphic slots, fixed millimetre size on every paper so one SVG serves A4
+# and Letter. Missing SVG = the design's built-in motif.
+slots:
+  year-band: {w: 170, h: 12}
+  month-band: {w: 96, h: 16}   # one per month: month-01 ... month-12
+
+type:
+  year_title: {size: 40, min: 28}
+  year_subtitle: {size: 11, min: 9}
+  mini_title: {size: 10, min: 8}
+  mini_day: {size: 8, min: 8}
+  holiday_list: {size: 8, min: 8}
+  month_title: {size: 30, min: 20}
+  month_year: {size: 14, min: 10}
+  weekday: {size: 9, min: 8}
+  day_number: {size: 12, min: 10}
+  holiday_label: {size: 8, min: 8}
+
+outputs:
+  year:
+    file: "calendar-2027-year-{design}-{paper}.pdf"
+    title: "2027 Calendar with Holidays"
+    subject: "2027 calendar printable on one page with US holidays. Print at 100% (Actual size)."
+    keywords: "2027 calendar printable, 2027 calendar with holidays, printable calendar 2027, {design}"
+  months:
+    file: "calendar-2027-monthly-{design}-{paper}.pdf"
+    title: "2027 Monthly Calendar"
+    subject: "Twelve printable 2027 monthly calendar pages with US holidays, landscape."
+    keywords: "2027 monthly calendar printable, 2027 calendar with holidays, {design}"
+  month:
+    file: "calendar-{month}-2027-{design}-{paper}.pdf"
+    title: "{Month} 2027 Calendar"
+    subject: "{Month} 2027 calendar printable with US holidays, landscape."
+    keywords: "{month} 2027 calendar printable, {month} 2027 calendar, {design}"
+
+# What the site serves. Single months stay in output/ until their pages exist
+# (an unlinked file in downloads/ is defect H).
+publish:
+  page: /calendars/2027/
+  files: [year, months]
+  designs: [geometric, botanical, minimal]

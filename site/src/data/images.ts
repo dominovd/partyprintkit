@@ -159,6 +159,24 @@ export const shots = {
     brief:
       'Vertical 1000x1500 flat lay of the full alphabet sheet: A to Z, 0 to 9, ampersand and exclamation mark, cut lines visible.',
   },
+  'sheet-calendar-2027-geometric': {
+    file: 'sheet-calendar-2027-geometric.png',
+    alt: 'Printable 2027 calendar in the geometric design: the whole year on one page with US holidays circled, and a monthly page',
+    ratio: '2 / 3',
+    brief: 'Product card rendered from the 2027 calendar PDFs by engine/publish.py.',
+  },
+  'sheet-calendar-2027-botanical': {
+    file: 'sheet-calendar-2027-botanical.png',
+    alt: 'Printable 2027 calendar in the botanical design: the whole year on one page with US holidays circled, and a monthly page',
+    ratio: '2 / 3',
+    brief: 'Product card rendered from the 2027 calendar PDFs by engine/publish.py.',
+  },
+  'sheet-calendar-2027-minimal': {
+    file: 'sheet-calendar-2027-minimal.png',
+    alt: 'Printable 2027 calendar in the minimal design: the whole year on one page with US holidays circled, and a monthly page',
+    ratio: '2 / 3',
+    brief: 'Product card rendered from the 2027 calendar PDFs by engine/publish.py.',
+  },
 } satisfies Record<string, Shot>;
 
 export type ShotId = keyof typeof shots;

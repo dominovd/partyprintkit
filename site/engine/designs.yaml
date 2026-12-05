@@ -1,0 +1,28 @@
+# Design tokens shared by every artifact the engine builds.
+# Palettes match src/data/kits.ts swatches and scripts/build-product-pdfs.py,
+# so a file downloaded from the site looks like the option clicked.
+#
+# `palette` is the full list of colours a graphic for this design may use
+# (lint_graphics.py rejects any other). `roles` maps those colours to jobs.
+
+ink: "#18383A"
+rule: "#9AA9A8"
+cut: "#999999"
+paper_preview: "#FBF6EC"
+
+designs:
+  botanical:
+    label: Botanical
+    motif: leaf
+    roles: {primary: "#1F5E60", accent: "#ED7059", support: "#7E9A6B", text: "#18383A"}
+    palette: ["#1F5E60", "#ED7059", "#7E9A6B", "#18383A", "#FFFFFF"]
+  geometric:
+    label: Geometric
+    motif: geometric
+    roles: {primary: "#1E706C", accent: "#ED7059", support: "#E9A93F", text: "#18383A"}
+    palette: ["#1E706C", "#ED7059", "#E9A93F", "#18383A", "#FFFFFF"]
+  minimal:
+    label: Minimal
+    motif: rule
+    roles: {primary: "#18383A", accent: "#ED7059", support: "#18383A", text: "#18383A"}
+    palette: ["#18383A", "#ED7059", "#FFFFFF"]
