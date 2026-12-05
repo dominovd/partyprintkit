@@ -1,0 +1,163 @@
+{
+ "birthday-banners": {
+  "words": 635,
+  "exact": 4,
+  "per1000": 6.3,
+  "variants": 8,
+  "title": true,
+  "h1": true,
+  "first120": 3,
+  "h2": [
+   "Botanical Birthday Banner",
+   "Geometric Birthday Banner",
+   "One banner is good. The whole look is better.",
+   "From PDF to party wall.",
+   "Keep a celebration ready.",
+   "Before you download."
+  ],
+  "headings_with_kw": 0,
+  "headings": 9,
+  "faq_with_kw": 0,
+  "faq": 4,
+  "double_kw_sentences": [],
+  "dashes": 2,
+  "research_words": []
+ },
+ "party-hats": {
+  "words": 620,
+  "exact": 3,
+  "per1000": 4.8,
+  "variants": 3,
+  "title": true,
+  "h1": true,
+  "first120": 2,
+  "h2": [
+   "Botanical Party Hat",
+   "Geometric Party Hat",
+   "From flat sheet to cone.",
+   "A hat is not a party.",
+   "Before you download."
+  ],
+  "headings_with_kw": 0,
+  "headings": 5,
+  "faq_with_kw": 0,
+  "faq": 4,
+  "double_kw_sentences": [],
+  "dashes": 0,
+  "research_words": []
+ },
+ "banner-letters": {
+  "words": 352,
+  "exact": 1,
+  "per1000": 2.8,
+  "variants": 1,
+  "title": true,
+  "h1": true,
+  "first120": 1,
+  "h2": [
+   "Print only the pages you need.",
+   "Before you download."
+  ],
+  "headings_with_kw": 0,
+  "headings": 2,
+  "faq_with_kw": 0,
+  "faq": 4,
+  "double_kw_sentences": [],
+  "dashes": 2,
+  "research_words": []
+ },
+ "banners": {
+  "words": 239,
+  "exact": 0,
+  "per1000": 0.0,
+  "variants": 0,
+  "title": false,
+  "h1": false,
+  "first120": 0,
+  "h2": [
+   "Happy birthday banner",
+   "Banner letters",
+   "One flag size, always.",
+   "About the banners."
+  ],
+  "headings_with_kw": 0,
+  "headings": 4,
+  "faq_with_kw": 0,
+  "faq": 3,
+  "double_kw_sentences": [],
+  "dashes": 0,
+  "research_words": []
+ },
+ "calendar-2027": {
+  "words": 778,
+  "exact": 9,
+  "per1000": 11.6,
+  "variants": 4,
+  "title": true,
+  "h1": true,
+  "first120": 4,
+  "h2": [
+   "Geometric 2027 Calendar",
+   "Botanical 2027 Calendar",
+   "Minimal 2027 Calendar",
+   "Every date already marked.",
+   "From PDF to wall.",
+   "Circled. Now celebrate it.",
+   "Before you print."
+  ],
+  "headings_with_kw": 3,
+  "headings": 7,
+  "faq_with_kw": 0,
+  "faq": 4,
+  "double_kw_sentences": [
+   "Free printable calendars 2027 Calendar Printable with Holidays The 2027 calendar as two pr"
+  ],
+  "dashes": 0,
+  "research_words": []
+ },
+ "home": {
+  "words": 358,
+  "exact": 1,
+  "per1000": 2.8,
+  "variants": 2,
+  "title": true,
+  "h1": true,
+  "first120": 1,
+  "h2": [
+   "One download. A whole party look.",
+   "Birthday Party Decoration Kit",
+   "Choose the thing you want to make.",
+   "Everything needed. Nothing in the way."
+  ],
+  "headings_with_kw": 0,
+  "headings": 7,
+  "faq_with_kw": 0,
+  "faq": 4,
+  "double_kw_sentences": [],
+  "dashes": 0,
+  "research_words": []
+ },
+ "printables": {
+  "words": 252,
+  "exact": 0,
+  "per1000": 0.0,
+  "variants": 4,
+  "title": false,
+  "h1": false,
+  "first120": 0,
+  "h2": [
+   "Party banners",
+   "Banner letters",
+   "Party hats",
+   "Or take the whole birthday kit.",
+   "About the printables."
+  ],
+  "headings_with_kw": 1,
+  "headings": 5,
+  "faq_with_kw": 1,
+  "faq": 3,
+  "double_kw_sentences": [],
+  "dashes": 0,
+  "research_words": []
+ }
+}

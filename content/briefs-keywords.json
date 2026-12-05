@@ -1,0 +1,147 @@
+{
+ "birthday-banners": {
+  "file": "site/src/pages/birthday/banners.astro",
+  "url": "/birthday/banners/",
+  "keyword": "happy birthday banner",
+  "variants": [
+   "printable happy birthday banner",
+   "happy birthday banner printable",
+   "free printable happy birthday banner",
+   "birthday banner printable",
+   "printable birthday banner"
+  ],
+  "tasks": [
+   "Primary keyword: 'happy birthday banner'. Variants: printable happy birthday banner, happy birthday banner printable, free printable happy birthday banner, birthday banner printable, printable birthday banner.",
+   "Now: 4 exact in 635 words (6.3 per 1000), 3 in the first 120 words, 0 of 9 H2/H3 with keyword or variant, 0 of 4 FAQ questions.",
+   "Target after the rewrite (the page grows with new FAQ, so recount): exact 'happy birthday banner' about 10-14 per 1000 words, which is 6-9 at today's length; 2 in the first 120 words (H1 + lede); 2-4 H3 or card titles; 2-3 FAQ questions; variants 5-10 per 1000.",
+   "Follow keyword-rules-ppk.md: it overrides the base rules where they differ. Never change an <h2> text.",
+   "Reach the targets by rewording the lede under H1, stage captions, panel subtitles, H3/card titles, alt texts in this file, FAQ questions and answers, and body paragraphs. Every inserted keyword must read naturally, at most one per sentence, never in two neighbouring sentences.",
+   "Add entities marked 'add' for this page in entities.md where they fit an existing block; new FAQ items are allowed for them (2-4 per page), answers 2-4 sentences, facts only from facts.md.",
+   "Do not touch imports, component props other than visible text, hrefs, file paths, ids, CSS, JSON-LD structure, numbers and sizes (copy them exactly from facts.md)."
+  ]
+ },
+ "party-hats": {
+  "file": "site/src/pages/party-hats.astro",
+  "url": "/party-hats/",
+  "keyword": "party hat template",
+  "variants": [
+   "printable party hat",
+   "party hat template printable",
+   "party hat pattern",
+   "party hat printable",
+   "birthday hat"
+  ],
+  "tasks": [
+   "Primary keyword: 'party hat template'. Variants: printable party hat, party hat template printable, party hat pattern, party hat printable, birthday hat.",
+   "Now: 3 exact in 620 words (4.8 per 1000), 2 in the first 120 words, 0 of 5 H2/H3 with keyword or variant, 0 of 4 FAQ questions.",
+   "Target after the rewrite (the page grows with new FAQ, so recount): exact 'party hat template' about 10-14 per 1000 words, which is 6-9 at today's length; 2 in the first 120 words (H1 + lede); 2-4 H3 or card titles; 2-3 FAQ questions; variants 5-10 per 1000.",
+   "Follow keyword-rules-ppk.md: it overrides the base rules where they differ. Never change an <h2> text.",
+   "Reach the targets by rewording the lede under H1, stage captions, panel subtitles, H3/card titles, alt texts in this file, FAQ questions and answers, and body paragraphs. Every inserted keyword must read naturally, at most one per sentence, never in two neighbouring sentences.",
+   "Add entities marked 'add' for this page in entities.md where they fit an existing block; new FAQ items are allowed for them (2-4 per page), answers 2-4 sentences, facts only from facts.md.",
+   "Do not touch imports, component props other than visible text, hrefs, file paths, ids, CSS, JSON-LD structure, numbers and sizes (copy them exactly from facts.md)."
+  ]
+ },
+ "banner-letters": {
+  "file": "site/src/pages/banners/letters.astro",
+  "url": "/banners/letters/",
+  "keyword": "banner letters",
+  "variants": [
+   "printable banner letters",
+   "free printable banner letters",
+   "letter banner",
+   "alphabet banner",
+   "printable letters for banners"
+  ],
+  "tasks": [
+   "Primary keyword: 'banner letters'. Variants: printable banner letters, free printable banner letters, letter banner, alphabet banner, printable letters for banners.",
+   "Now: 1 exact in 352 words (2.8 per 1000), 1 in the first 120 words, 0 of 2 H2/H3 with keyword or variant, 0 of 4 FAQ questions.",
+   "Target after the rewrite (the page grows with new FAQ, so recount): exact 'banner letters' about 10-14 per 1000 words, which is 4-5 at today's length; 2 in the first 120 words (H1 + lede); 2-4 H3 or card titles; 2-3 FAQ questions; variants 5-10 per 1000.",
+   "Follow keyword-rules-ppk.md: it overrides the base rules where they differ. Never change an <h2> text.",
+   "Reach the targets by rewording the lede under H1, stage captions, panel subtitles, H3/card titles, alt texts in this file, FAQ questions and answers, and body paragraphs. Every inserted keyword must read naturally, at most one per sentence, never in two neighbouring sentences.",
+   "Add entities marked 'add' for this page in entities.md where they fit an existing block; new FAQ items are allowed for them (2-4 per page), answers 2-4 sentences, facts only from facts.md.",
+   "Do not touch imports, component props other than visible text, hrefs, file paths, ids, CSS, JSON-LD structure, numbers and sizes (copy them exactly from facts.md)."
+  ]
+ },
+ "banners": {
+  "file": "site/src/pages/banners/index.astro",
+  "url": "/banners/",
+  "keyword": "printable banner",
+  "variants": [
+   "free printable banner",
+   "printable party banner",
+   "printable banners",
+   "party banner"
+  ],
+  "tasks": [
+   "Primary keyword: 'printable banner'. Variants: free printable banner, printable party banner, printable banners, party banner.",
+   "Now: 0 exact in 239 words (0.0 per 1000), 0 in the first 120 words, 0 of 4 H2/H3 with keyword or variant, 0 of 3 FAQ questions.",
+   "Target after the rewrite (the page grows with new FAQ, so recount): exact 'printable banner' about 10-14 per 1000 words, which is 2-3 at today's length; 2 in the first 120 words (H1 + lede); 2-4 H3 or card titles; 2-3 FAQ questions; variants 5-10 per 1000.",
+   "The <title> (Base title prop) lacks the keyword: rewrite it to start with 'printable banner' (Title Case), keep it under 65 characters, keep the description prop meaning.",
+   "Follow keyword-rules-ppk.md: it overrides the base rules where they differ. Never change an <h2> text.",
+   "Reach the targets by rewording the lede under H1, stage captions, panel subtitles, H3/card titles, alt texts in this file, FAQ questions and answers, and body paragraphs. Every inserted keyword must read naturally, at most one per sentence, never in two neighbouring sentences.",
+   "Add entities marked 'add' for this page in entities.md where they fit an existing block; new FAQ items are allowed for them (2-4 per page), answers 2-4 sentences, facts only from facts.md.",
+   "Do not touch imports, component props other than visible text, hrefs, file paths, ids, CSS, JSON-LD structure, numbers and sizes (copy them exactly from facts.md)."
+  ]
+ },
+ "calendar-2027": {
+  "file": "site/src/pages/calendars/2027.astro",
+  "url": "/calendars/2027/",
+  "keyword": "2027 calendar",
+  "variants": [
+   "2027 calendar printable",
+   "printable 2027 calendar",
+   "2027 calendar with holidays",
+   "2027 monthly calendar",
+   "printable calendar 2027"
+  ],
+  "tasks": [
+   "Primary keyword: '2027 calendar'. Variants: 2027 calendar printable, printable 2027 calendar, 2027 calendar with holidays, 2027 monthly calendar, printable calendar 2027.",
+   "Now: 9 exact in 778 words (11.6 per 1000), 4 in the first 120 words, 3 of 7 H2/H3 with keyword or variant, 0 of 4 FAQ questions.",
+   "Target after the rewrite (the page grows with new FAQ, so recount): exact '2027 calendar' about 10-14 per 1000 words, which is 8-11 at today's length; 2 in the first 120 words (H1 + lede); 2-4 H3 or card titles; 2-3 FAQ questions; variants 5-10 per 1000.",
+   "Follow keyword-rules-ppk.md: it overrides the base rules where they differ. Never change an <h2> text.",
+   "Reach the targets by rewording the lede under H1, stage captions, panel subtitles, H3/card titles, alt texts in this file, FAQ questions and answers, and body paragraphs. Every inserted keyword must read naturally, at most one per sentence, never in two neighbouring sentences.",
+   "Add entities marked 'add' for this page in entities.md where they fit an existing block; new FAQ items are allowed for them (2-4 per page), answers 2-4 sentences, facts only from facts.md.",
+   "Do not touch imports, component props other than visible text, hrefs, file paths, ids, CSS, JSON-LD structure, numbers and sizes (copy them exactly from facts.md)."
+  ]
+ },
+ "home": {
+  "file": "site/src/pages/index.astro",
+  "url": "/",
+  "keyword": "printable party decorations",
+  "variants": [
+   "party printables",
+   "free printable party decorations",
+   "printable birthday decorations",
+   "party decorations"
+  ],
+  "tasks": [
+   "Primary keyword: 'printable party decorations'. Variants: party printables, free printable party decorations, printable birthday decorations, party decorations.",
+   "Now: 1 exact in 358 words (2.8 per 1000), 1 in the first 120 words, 0 of 7 H2/H3 with keyword or variant, 0 of 4 FAQ questions.",
+   "Target after the rewrite (the page grows with new FAQ, so recount): exact 'printable party decorations' about 10-14 per 1000 words, which is 4-5 at today's length; 2 in the first 120 words (H1 + lede); 2-4 H3 or card titles; 2-3 FAQ questions; variants 5-10 per 1000.",
+   "Follow keyword-rules-ppk.md: it overrides the base rules where they differ. Never change an <h2> text.",
+   "Reach the targets by rewording the lede under H1, stage captions, panel subtitles, H3/card titles, alt texts in this file, FAQ questions and answers, and body paragraphs. Every inserted keyword must read naturally, at most one per sentence, never in two neighbouring sentences.",
+   "Add entities marked 'add' for this page in entities.md where they fit an existing block; new FAQ items are allowed for them (2-4 per page), answers 2-4 sentences, facts only from facts.md.",
+   "Do not touch imports, component props other than visible text, hrefs, file paths, ids, CSS, JSON-LD structure, numbers and sizes (copy them exactly from facts.md)."
+  ]
+ },
+ "printables": {
+  "file": "site/src/pages/printables.astro",
+  "url": "/printables/",
+  "keyword": "party printables",
+  "variants": [
+   "free party printables",
+   "printable party decorations",
+   "free printables"
+  ],
+  "tasks": [
+   "Primary keyword: 'party printables'. Variants: free party printables, printable party decorations, free printables.",
+   "Now: 0 exact in 252 words (0.0 per 1000), 0 in the first 120 words, 1 of 5 H2/H3 with keyword or variant, 1 of 3 FAQ questions.",
+   "Target after the rewrite (the page grows with new FAQ, so recount): exact 'party printables' about 10-14 per 1000 words, which is 3-4 at today's length; 2 in the first 120 words (H1 + lede); 2-4 H3 or card titles; 2-3 FAQ questions; variants 5-10 per 1000.",
+   "The <title> (Base title prop) lacks the keyword: rewrite it to start with 'party printables' (Title Case), keep it under 65 characters, keep the description prop meaning.",
+   "Follow keyword-rules-ppk.md: it overrides the base rules where they differ. Never change an <h2> text.",
+   "Reach the targets by rewording the lede under H1, stage captions, panel subtitles, H3/card titles, alt texts in this file, FAQ questions and answers, and body paragraphs. Every inserted keyword must read naturally, at most one per sentence, never in two neighbouring sentences.",
+   "Add entities marked 'add' for this page in entities.md where they fit an existing block; new FAQ items are allowed for them (2-4 per page), answers 2-4 sentences, facts only from facts.md.",
+   "Do not touch imports, component props other than visible text, hrefs, file paths, ids, CSS, JSON-LD structure, numbers and sizes (copy them exactly from facts.md)."
+  ]
+ }
+}

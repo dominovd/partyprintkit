@@ -9,7 +9,7 @@ A file is accepted only if:
     and the viewBox has the same proportions;
   * it has no raster images, live text, filters, gradients or masks;
   * every fill and stroke colour belongs to the design palette (designs.yaml);
-  * no stroke is thinner than 0.1 mm at print size;
+  * no stroke is thinner than 0.18 mm (0.5 pt) at print size;
   * svglib can render it (the PDF engine uses svglib).
 Missing files are listed, not failed: the slot falls back to the built-in motif.
 """
@@ -27,7 +27,7 @@ from engine.core import ENGINE, GRAPHICS, load_yaml, tokens  # noqa: E402
 
 FORBIDDEN = {"image", "text", "tspan", "textPath", "foreignObject", "filter", "linearGradient",
              "radialGradient", "mask", "pattern", "use"}
-MIN_STROKE_MM = 0.1
+MIN_STROKE_MM = 0.18   # PRODUCT.md section 5: nothing thinner than 0.5 pt
 TOL_MM = 0.1
 NAMED = {"white": "#FFFFFF", "black": "#000000"}
 
