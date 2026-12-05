@@ -37,6 +37,14 @@ const faq = [
     q: 'Will it print correctly on A4?',
     a: 'Yes. A4 has its own files, laid out for A4 rather than shrunk from Letter, so the margins and the writing squares come out the same on either paper. Print at 100% or “Actual size”.',
   },
+  {
+    q: 'What can I use the 2027 calendar printable for?',
+    a: 'Birthdays and party dates, school dates, and appointments. Circle the day on the year page, then write the time in the day square on the monthly page. Each day square is about 1.4 in wide.',
+  },
+  {
+    q: 'Is there a 2027 monthly calendar as well as the year page?',
+    a: 'Yes. The monthly PDF has 12 landscape pages, one month per page, January on page 1. The year page is portrait and shows all 12 months small, with the holidays circled and listed under the months.',
+  },
 ];
 
 const jsonLd = [
@@ -105,7 +113,7 @@ const jsonLd = [
           <h1 class="h1">2027 Calendar Printable with Holidays</h1>
         </div>
         <p class="head__lede">
-          The 2027 calendar as two printable PDFs: the whole year on one page with every holiday
+          Two printable 2027 calendar PDFs: the whole year on one page with every holiday
           circled, and twelve monthly pages with room to write. US Letter and A4, three designs, no
           account.
         </p>
@@ -136,10 +144,10 @@ const jsonLd = [
         </div>
 
         <p class="stage__caption">
-          One 2027 printable calendar in three designs: geometric, botanical and minimal. The year
-          page is portrait, the monthly calendar pages are landscape, and both carry the same 2027
-          calendar with holidays: federal days off plus Valentine’s Day, Easter, Halloween and the
-          rest of the year’s celebrations.
+          The printable 2027 calendar comes in three designs: geometric, botanical and minimal. The
+          year page is portrait, the monthly calendar pages are landscape, and both carry the same
+          2027 calendar with holidays: federal days off plus Valentine’s Day, Easter, Halloween and
+          the rest of the year’s celebrations.
         </p>
       </div>
 
@@ -150,7 +158,7 @@ const jsonLd = [
             <div class="pane panel__body" data-design={design.id}>
               <h2 class="panel__title">{design.name} 2027 Calendar</h2>
               <p class="panel__sub">
-                Year on one page, or all twelve months one per page. Print at 100%.
+                The 2027 monthly calendar, or the year on one page. Print at 100%.
               </p>
               <p class="panel__label">Year on one page</p>
               <div class="panel__buttons">
@@ -245,7 +253,7 @@ const jsonLd = [
       <h2 class="h2">Circled. Now celebrate it.</h2>
       <p class="lede kit__lede">
         A circled date needs a party. The decorations share the calendar’s palette, so the banner on
-        the wall matches the calendar beside it.
+        the wall matches the 2027 calendar beside it.
       </p>
       <div class="kit__grid">
         <Link route={routes.birthdayBanners} class="kit__card">

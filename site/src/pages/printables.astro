@@ -35,15 +35,22 @@ const products: Card[] = [
     shot: 'piece-hat',
     route: routes.partyHats,
   },
+  {
+    title: '2027 calendar',
+    blurb: 'Year on a page, 12 months',
+    detail: 'The whole year on one page with US holidays circled, plus twelve monthly pages, in three designs.',
+    shot: 'sheet-calendar-2027-geometric',
+    route: routes.calendar2027,
+  },
 ];
 
 const faq = [
   {
-    q: 'Do the printables match each other?',
+    q: 'Do the party printables match each other?',
     a: 'Yes. Every piece is drawn in the same two designs with the same palette and the same 0.25 pt cut line, so a banner and a hat printed on the same afternoon look like one set.',
   },
   {
-    q: 'Can I get everything in one file?',
+    q: 'Can I get all the party printables in one file?',
     a: 'The complete birthday kit is one PDF: banner, hats, cupcake toppers, signs and favor tags, nineteen sheets in total.',
   },
   {
@@ -80,7 +87,7 @@ const jsonLd = [
 ---
 
 <Base
-  title="All Free Printables: Party Banners, Letters and Hats"
+  title="Party Printables: Free Banners, Letters and Hats"
   description="Every free printable on PartyPrintKit: party banner flags, the full banner alphabet and party hat templates. Print-ready PDFs for A4 and US Letter, no editor and no sign-up."
   path={path}
   socialImage={socialImage}
@@ -93,11 +100,10 @@ const jsonLd = [
   <section class="wrap head">
     <div>
       <p class="eyebrow">Everything ready to print</p>
-      <h1 class="h1">All printables.</h1>
+      <h1 class="h1">All party printables.</h1>
     </div>
     <p class="head__lede">
-      Three finished printables so far, each drawn in the same two designs. More arrive one at a
-      time, when the files and the photographs are both done.
+      Free party printables, each drawn as part of one set. More printable party decorations arrive one at a time, when the files and the photographs are both done.
     </p>
   </section>
 
@@ -124,8 +130,7 @@ const jsonLd = [
         <p class="eyebrow kit__eyebrow">One download</p>
         <h2 class="h2">Or take the whole birthday kit.</h2>
         <p class="kit__lede">
-          Banner, party hats, cupcake toppers, signs and favor tags in a single PDF: nineteen sheets
-          in one style, for A4 or US Letter.
+          Banner, party hats, cupcake toppers, signs and favor tags in a single PDF: nineteen sheets of party printables in one style, for A4 or US Letter.
         </p>
         <div class="kit__actions">
           <DownloadButton href="/downloads/birthday-kit-geometric-a4.pdf" label="Download kit · A4 ↓" newTab />

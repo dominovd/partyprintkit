@@ -23,10 +23,12 @@ ROOT = Path(__file__).resolve().parents[2]
 BRIEFS = ROOT / "content" / "briefs-keywords.json"
 
 
-def strip(fragment: str) -> str:
+def strip(fragment: str, blocks: bool = False) -> str:
     fragment = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", fragment, flags=re.S)
+    if blocks:  # a heading, paragraph, list item or cell ends a sentence
+        fragment = re.sub(r"</?(h[1-6]|p|li|td|th|summary|figcaption|strong|b|dt|dd|div)[^>]*>", " \u2029 ", fragment)
     fragment = re.sub(r"<[^>]+>", " ", fragment)
-    return re.sub(r"\s+", " ", htmllib.unescape(fragment)).strip()
+    return re.sub(r"[ \t\n\r]+", " ", htmllib.unescape(fragment)).strip()
 
 
 def kw_re(kw: str) -> re.Pattern:
@@ -47,7 +49,8 @@ def measure(page_html: str, kw: str, variants: list[str]) -> dict:
     allkw = [rx] + [kw_re(v) for v in variants]
     any_kw = lambda s: any(r.search(s) for r in allkw)  # noqa: E731
     first120 = " ".join(words[:120])
-    sentences = re.split(r"(?<=[.!?])\s+", text)
+    sentences = [s for chunk in strip(main, blocks=True).split("\u2029")
+                 for s in re.split(r"(?<=[.!?:])\s+", chunk) if s.strip()]
     return {
         "words": len(words),
         "exact": exact,
@@ -87,8 +90,10 @@ def main() -> None:
     if "--check" in args:
         base = json.loads(Path(args[args.index("--check") + 1]).read_text())
         for slug, m in out.items():
-            if base.get(slug) and base[slug]["h2"] != m["h2"]:
-                fails.append(f"{slug}: H2 changed {base[slug]['h2']} -> {m['h2']}")
+            if base.get(slug):
+                it = iter(m["h2"])
+                if not all(h in it for h in base[slug]["h2"]):  # old H2 kept, in order; new cards may add H2
+                    fails.append(f"{slug}: H2 changed {base[slug]['h2']} -> {m['h2']}")
             if m["per1000"] > 20:
                 fails.append(f"{slug}: keyword {m['per1000']} per 1000, ceiling 20")
             if m["double_kw_sentences"]:

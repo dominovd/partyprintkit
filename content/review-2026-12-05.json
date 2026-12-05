@@ -1,0 +1,18 @@
+{
+ "birthday-banners": {"1":"accept","2":"accept","3":"accept","4":"accept","5":"accept","6":"accept","7":"accept","8":"accept",
+   "9":{"sub":[["Can I print this birthday banner printable on A4 and US Letter?","Can I print the happy birthday banner on A4 and US Letter?"]]}},
+ "party-hats": {"0":"accept","1":"accept","2":"accept","4":"accept","6":"accept","7":"accept",
+   "8":{"replace":"q: 'Is there a matching banner?',\n    a: 'Yes. The hat shares its palette and cut lines with the whole kit, so it sits next to the <a href=\"/birthday/banners/\">printable happy birthday banner</a> and the rest of the birthday set without looking borrowed.',\n  },\n  {\n    q: 'Can I use the party hat template for a classroom birthday?',\n    a: 'Yes. The license covers school, library, church, club and community events, so a class set is fine. Print one sheet per child and let them color the flat pattern before rolling. Selling the printed hats is not allowed.',"}},
+ "banner-letters": {"0":{"sub":[["Print only the banner letters you need","Print only the letters you need"]]},"1":"accept","2":"accept","3":"accept","4":"accept","5":"accept","6":"accept","7":"accept",
+   "9":{"sub":[["Staples, UPS Store and Office Depot all take a PDF. Ask for 100% scale, not fit to page.","Ask for 100% scale, not fit to page, and bring the A4 or US Letter file that matches their paper."]]},"10":"accept"},
+ "banners": {"0":"accept","1":{"sub":[["<p class=\"eyebrow\">Free printable banner</p>","<p class=\"eyebrow\">Free party banners</p>"],["<h1 class=\"h1\">Printable banner.</h1>","<h1 class=\"h1\">Printable banner sets.</h1>"]]},
+   "2":"accept","3":{"sub":[["Printable banner, ready to print","Printable banner, spelled out"]]},"4":"accept","5":"accept","6":"accept"},
+ "calendar-2027": {"0":"accept","1":"accept","2":"accept","5":"accept","7":"accept"},
+ "home": {"0":"accept","1":"accept","2":"accept","3":"accept",
+   "5":{"sub":[["Download the complete printable birthday decorations\n          now,","Download all the printable birthday decorations\n          now,"]]},
+   "7":{"replace":"q: 'What paper should I use for printable party decorations?',\n    a: 'Use 90 to 120 gsm paper for banner flags and 160 to 200 gsm matte cardstock for hats, toppers, signs and favor tags. Matte, not glossy: glossy smudges under inkjet ink.',"},
+   "8":"accept","9":"accept"},
+ "printables": {"0":"accept",
+   "1":{"replace":"Free party printables, each drawn as part of one set. More printable party decorations arrive one at a time, when the files and the photographs are both done."},
+   "5":"accept","6":"accept","7":"accept","8":"accept"}
+}

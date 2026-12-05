@@ -20,20 +20,28 @@ const pin = pinUrl({
 
 const faq = [
   {
-    q: 'What is on the alphabet sheet?',
+    q: 'What is on the printable banner letters sheet?',
     a: "A to Z, 0 to 9, ampersand, exclamation and question marks, period, comma, apostrophe, hyphen and a blank flag. Each page holds one true-size 5 × 7 flag.",
   },
   {
     q: 'Can I spell a name or an age?',
-    a: 'That is what the sheet is for. HAPPY 40TH BIRTHDAY, a first name, a nickname, a team, anything that fits the wall.',
+    a: 'That is what the sheet is for. HAPPY 40TH BIRTHDAY, a first name, a nickname, a team, anything that fits the wall. People also spell WELCOME HOME, CONGRATS GRAD, HAPPY ANNIVERSARY and BABY SHOWER.',
+  },
+  {
+    q: 'What tools do I need to cut the banner letters?',
+    a: 'Scissors work. A paper trimmer gives straighter edges on the long sides. A hole punch makes the two hanging holes cleanly, though the holes are already marked on each flag.',
   },
   {
     q: 'Do the letters match the ready-made banners?',
     a: 'Yes. Same pennant shape, same 0.25 pt cut line and same hanging holes as the <a href="/birthday/banners/">printable happy birthday banner</a>, so a custom word can join a ready-made set.',
   },
   {
+    q: 'Can I print banner letters at a print shop?',
+    a: 'Yes. The terms allow printing for your own party at home or at a print shop. Ask for 100% scale, not fit to page, and bring the A4 or US Letter file that matches their paper.',
+  },
+  {
     q: 'What paper works best?',
-    a: 'Regular 90–120 gsm paper is enough for a light banner. Matte 160–200 gsm cardstock gives flags that hang flat and last through the party.',
+    a: 'Regular 90 to 120 gsm paper is enough for a light banner. Matte 160 to 200 gsm cardstock gives flags that hang flat and last through the party.',
   },
 ];
 
@@ -88,8 +96,7 @@ const jsonLd = [
       <p class="eyebrow">Spell anything</p>
       <h1 class="h1">Printable Banner Letters</h1>
       <p class="lede top__lede">
-        The full alphabet as pennant flags, plus numbers and punctuation. Print the letters you need
-        and spell any message: a name, an age, a welcome, a joke.
+        Free printable banner letters: the full alphabet as pennant flags, plus numbers and punctuation. Print only the letters you need and spell any message: a name, an age, a welcome, a joke.
       </p>
       <div class="top__buttons">
         <DownloadButton href="/downloads/banner-letters-geometric-a4.pdf" label="Download PDF · A4" newTab />
@@ -101,12 +108,12 @@ const jsonLd = [
     </div>
     <figure class="top__sheet">
       <Shot id="letters-alphabet-sheet" loading="eager" sizes="(max-width: 900px) 92vw, 420px" />
-      <figcaption>The sheet you print · 1000 × 1500</figcaption>
+      <figcaption>Printable banner letters sheet · 1000 × 1500</figcaption>
     </figure>
   </section>
 
   <TrustBar
-    headline="Printable letters, ready to spell."
+    headline="Letter banner, ready to spell."
     items={['A to Z, 0 to 9', 'Punctuation and blank flag', 'Same 5 × 7 cut and holes as the geometric kit']}
   />
 
@@ -115,21 +122,17 @@ const jsonLd = [
     <h2 class="h3">Print only the pages you need.</h2>
     <div class="cols">
       <p>
-        <b>Pick the message.</b> Write the wording out and note each character’s page number. The PDF
-        puts one true-size flag on each page, so the print dialog page range lets you print only the
-        letters and punctuation you need.
+        <b>Pick the message.</b> Write the wording out and note each character’s page number. The PDF puts one true-size flag on each page, so the print dialog page range lets you print only the banner letters and punctuation you need.
       </p>
       <p>
         <b>Print at 100%.</b> Choose “Actual size” rather than “Fit to page”, so every flag comes out
         the same width and the letters line up on the string.
       </p>
       <p>
-        <b>Cut and hang.</b> Cut on the dashed 0.25 pt outline, punch the two marked holes and thread
-        string through the back. Leave a small gap between letters so the line curves.
+        <b>Cut and hang.</b> Cut on the dashed 0.25 pt outline, punch the two marked holes and thread string or twine through the back. Leave a small gap between flags so the line curves. Mini clothespins work too if you hang the line first.
       </p>
       <p>
-        <b>Mix with the geometric set.</b> The flags use the same outline, motif row and hanging holes
-        as the <Link route={routes.birthdayBanners} class="text-link" label="released birthday banner" />.
+        <b>Mix with the geometric set.</b> The flags use the same outline, motif row and hanging holes as the <Link route={routes.birthdayBanners} class="text-link" label="released birthday banner" />, so a custom alphabet banner hangs level with a ready-made one.
       </p>
     </div>
   </section>
